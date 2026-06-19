@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+*.log
+tmp/
+private/
+node_modules/
+dist/
+build/
+.cache/
+exports/
+renders/
+
